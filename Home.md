@@ -2,6 +2,14 @@ Welcome to the corda-playground wiki!
 
 This page contains stuff to document and anything experienced when playing around.
 
+## Design
+
+### Questions
+
+- we have identities and nodes. When is a node part of a contract? Or do we only know the relationship between the two using the address book? Does Nuts automatically assign the correct Corda Party when the address book updates? So no new contract is needed? (just new signatures). Does a patient need to know the Parties behind the user? Explore using just identities in the contract, linking the identities to the node is part of the validation step of a node. Querying consent records does not give you the software-user link.
+
+## other
+
 ### References
 
 - https://www.hl7.org/fhir/consent.html
