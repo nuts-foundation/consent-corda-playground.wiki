@@ -15,6 +15,8 @@ This page contains stuff to document and anything experienced when playing aroun
 
 Persisting data to a local DB can help in integration with local services. Data is also stored in the vault. We'll have to find out if querying the vault directly (for the REST services on the node) has a negative effect on performance.
 
+You can only query the vault on specific stuff present in the different interfaces (LinearState and such). This means that any user Identity must be persisted and can not be queried through a standard Vault query. Listing all states for a node can be queried through a standard VaultQuery. But this is of no use since the Vault will be multi-tenant. Only the custom persisted state variables give access to a specific tenant!
+
 #### Shell commands
 
 `flow start GiveAccess bsn: "1", agbCode: "2", customerCode: "NE0001", parties: [ "O=PartyA, L=London, C=GB", "O=PartyB, L=New York, C=US" ]`
