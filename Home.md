@@ -35,5 +35,6 @@ You can only query the vault on specific stuff present in the different interfac
 `run vaultQuery contractStateType: nl.nuts.consent.state.ConsentState`
 
 http://www.crashub.org/
+http://www.crashub.org/1.3/reference.html#commands_as_script
 
 In the future we can provide a couple of scripts so custom criteria queries can be used!
