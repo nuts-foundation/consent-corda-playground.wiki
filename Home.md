@@ -33,3 +33,7 @@ You can only query the vault on specific stuff present in the different interfac
 `flow start GiveAccess bsn: "1", agbCode: "2", customerCode: "NE0001", parties: [ "O=PartyA, L=London, C=GB", "O=PartyB, L=New York, C=US" ]`
 
 `run vaultQuery contractStateType: nl.nuts.consent.state.ConsentState`
+
+http://www.crashub.org/
+
+In the future we can provide a couple of scripts so custom criteria queries can be used!
