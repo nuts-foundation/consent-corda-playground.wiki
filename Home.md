@@ -8,7 +8,7 @@ A ContractState is the triangle >> patient, professional, custodian.
 Multiple signing parties would suggest more than 1 piece of software per patient/professional
 
 ### Addons
-like rpc listener and an api. Should be part of the cordapp or a separate service (with more memory overhead)???
+like rpc listener and an api. Should be part of the cordapp or a separate service (with more memory overhead)??? => Plugins to the rescue
 
 ### States
 
