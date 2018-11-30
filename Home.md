@@ -5,7 +5,11 @@ This page contains stuff to document and anything experienced when playing aroun
 ## Design
 
 A ContractState is the triangle >> patient, professional, custodian.
-Multiple signinbg parties would suggest more than 1 piece of software per patient/professional
+Multiple signing parties would suggest more than 1 piece of software per patient/professional
+
+### States
+
+Version Consent classes: ConsentV1, then make state and contract sub-classes. This is to make the classes sort of immutable so the serialised object will not break anywhere.
 
 ### Questions
 
