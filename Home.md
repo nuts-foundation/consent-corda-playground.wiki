@@ -3,12 +3,11 @@ Welcome to the corda-playground wiki!
 This page contains stuff to document and anything experienced when playing around.
 
 ## Design
-
 A ContractState is the triangle >> patient, professional, custodian.
 Multiple signing parties would suggest more than 1 piece of software per patient/professional
 
 ### Addons
-like rpc listener and an api. Should be part of the cordapp or a separate service (with more memory overhead)??? => Plugins to the rescue
+like rpc listener and an api. Should be part of the cordapp or a separate service (with more memory overhead)? Any updates by Nuts should not require any immediate updates from anybody running a Nuts node, this means a loose coupling is needed somewhere. Users of Nuts should not have to build Java Corda code!
 
 ### States
 
