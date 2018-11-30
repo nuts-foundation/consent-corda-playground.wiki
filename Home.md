@@ -9,7 +9,7 @@ Multiple signing parties would suggest more than 1 piece of software per patient
 
 ### States
 
-Version Consent classes: ConsentV1, then make state and contract sub-classes. This is to make the classes sort of immutable so the serialised object will not break anywhere.
+Version Consent classes: ConsentV1, then make state and contract sub-classes. This is to make the classes sort of immutable so the serialised object will not break anywhere. (only adding with default values may work, but will it be functionally correct?)
 
 ### Questions
 
