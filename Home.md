@@ -9,7 +9,7 @@ Multiple signing parties would suggest more than 1 piece of software per patient
 ### Connecting Nuts to your Infra
 Any updates to Nuts should not require any immediate updates from anybody running a Nuts node, this means a loose coupling is needed somewhere. Users of Nuts should not have to build Java Corda code! According to the corda docs, the webserver will be removed from the 'official' node. Any interaction must go through the RPC api. This means that the web api/event handling has to be done by a separate Java process. We will call it the bridge for now. The bridge will be deployed as part of the Nuts node. To get events out of the Nuts node to other backend services will start off with an ZeroMQ connection using the [Node-Coordination](http://zguide.zeromq.org/page:all#Node-Coordination) pattern. The REQ-REP part is for setting the start timestamp to start events from.
 
-The bridge is a Java process (like Corda), eliminating the http REST server in favour of using the ZeroMQ REQ-REP pattern saves us ~20mb of memory.
+The bridge is a Java process (like Corda), eliminating the http REST server and using the ZeroMQ REQ-REP pattern saves us ~20mb of memory.
 
 ### States
 
