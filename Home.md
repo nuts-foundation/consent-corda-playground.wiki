@@ -11,6 +11,10 @@ Any updates to Nuts should not require any immediate updates from anybody runnin
 
 The bridge is a Java process (like Corda), eliminating the http REST server and using the ZeroMQ REQ-REP pattern saves us ~20mb of memory.
 
+### PGO's
+
+Although a patient may access its data, the PGO may not. So the PGO must also be added to the Consent record.
+
 ### States
 
 Version Consent classes: ConsentV1, then make state and contract sub-classes. This is to make the classes sort of immutable so the serialised object will not break anywhere. (only adding with default values may work, but will it be functionally correct?)
