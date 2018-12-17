@@ -22,6 +22,7 @@ Version Consent classes: ConsentV1, then make state and contract sub-classes. Th
 ### Questions
 
 - we have identities and nodes. When is a node part of a contract? Or do we only know the relationship between the two using the address book? Does Nuts automatically assign the correct Corda Party when the address book updates? So no new contract is needed? (just new signatures). Does a patient need to know the Parties behind the user? Explore using just identities in the contract, linking the identities to the node is part of the validation step of a node. Querying consent records does not give you the software-user link.
+- some people will need more protection from random care providers gaining access. For example; politicians, TV personalities, singers, people charged with a crime, other famous people. In our model where doctors and nurses can add consent to give themselves access to a patient's medical data, it would only take one reporter with a medical license or one bribed nurse to leak a person's information. Suggestion: add a "mode" where someone can whitelist the people who can add consent (for example: only myself and my GP), with maybe an exception for emergency services.
 
 ## other
 
