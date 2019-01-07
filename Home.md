@@ -19,6 +19,9 @@ Although a patient may access its data, the PGO may not. So the PGO must also be
 
 Version Consent classes: ConsentV1, then make state and contract sub-classes. This is to make the classes sort of immutable so the serialised object will not break anywhere. (only adding with default values may work, but will it be functionally correct?)
 
+### Transactions and multiple output states. 
+In Corda, it is possible for a single flow/transaction to have multiple commands. Does this mean we can have a PGO command and a HC command and only synchronise these with the correct parties or have the PGO party ignore the HC command which has the BSN? It's worth to check since this would mean the PGO party really isn't storing any BSN's!
+
 ### Questions
 
 - we have identities and nodes. When is a node part of a contract? Or do we only know the relationship between the two using the address book? Does Nuts automatically assign the correct Corda Party when the address book updates? So no new contract is needed? (just new signatures). Does a patient need to know the Parties behind the user? Explore using just identities in the contract, linking the identities to the node is part of the validation step of a node. Querying consent records does not give you the software-user link.
